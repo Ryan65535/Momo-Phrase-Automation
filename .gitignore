@@ -1,0 +1,12 @@
+# Logs and temp files
+*.log
+*.png
+*.xml
+__pycache__/
+*.pyc
+
+# Large binaries and environments (user downloads separately)
+tools/
+
+# Archives
+*.zip
